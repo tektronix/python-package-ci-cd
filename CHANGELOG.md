@@ -21,6 +21,86 @@ Things to be included in the next release go here.
 ### Changed
 
 - Bumped dependency versions.
+
+---
+
+## v1.10.3 (2026-12-04)
+
+### Merged Pull Requests
+
+- chore(python-deps): update dependency packaging to v26.4 in all dependant actions ([#1362](https://github.com/tektronix/python-package-ci-cd/pull/1362))
+- chore(python-deps): update dependency tomlkit to v0.15.3 in all dependant actions ([#1361](https://github.com/tektronix/python-package-ci-cd/pull/1361))
+- chore(python-deps): update dependency virtualenv to v21.15.13 in all dependant actions ([#1360](https://github.com/tektronix/python-package-ci-cd/pull/1360))
+- chore(python-deps): update dependency pbs-installer to v2026.11.23 in all dependant actions ([#1359](https://github.com/tektronix/python-package-ci-cd/pull/1359))
+- chore(python-deps): update dependency charset-normalizer to v3.5.3 in all dependant actions ([#1356](https://github.com/tektronix/python-package-ci-cd/pull/1356))
+- chore(python-deps): update dependency pbs-installer to v2026.11.10 in all dependant actions ([#1355](https://github.com/tektronix/python-package-ci-cd/pull/1355))
+- chore(python-deps): update dependency certifi to v2026.11.20 in all dependant actions ([#1352](https://github.com/tektronix/python-package-ci-cd/pull/1352))
+- chore(python-deps): update dependency poetry to v2.5.2 in all dependant actions ([#1351](https://github.com/tektronix/python-package-ci-cd/pull/1351))
+- chore(python-deps): update dependency virtualenv to v21.15.11 in all dependant actions ([#1350](https://github.com/tektronix/python-package-ci-cd/pull/1350))
+- chore(python-deps): update dependency soupsieve to v4.1.2 in all dependant actions ([#1341](https://github.com/tektronix/python-package-ci-cd/pull/1341))
+- chore(python-deps): update dependency pyyaml to v6.0.4 in all dependant actions ([#1349](https://github.com/tektronix/python-package-ci-cd/pull/1349))
+- chore(python-deps): update dependency platformdirs to v4.14.8 in all dependant actions ([#1347](https://github.com/tektronix/python-package-ci-cd/pull/1347))
+- chore(python-deps): update dependency typer to v0.29.2 in all dependant actions ([#1342](https://github.com/tektronix/python-package-ci-cd/pull/1342))
+- chore(python-deps): update dependency virtualenv to v21.15.9 in all dependant actions ([#1343](https://github.com/tektronix/python-package-ci-cd/pull/1343))
+- chore(python-deps): update dependency pylint to v4.1.4 for dev ([#1330](https://github.com/tektronix/python-package-ci-cd/pull/1330))
+- chore(python-deps): update pydantic dependencies in all dependant actions ([#1286](https://github.com/tektronix/python-package-ci-cd/pull/1286))
+- chore(python-deps): update dependency filelock to v4.2.12 in all dependant actions ([#1340](https://github.com/tektronix/python-package-ci-cd/pull/1340))
+- chore(python-deps): update dependency virtualenv to v21.15.8 in all dependant actions ([#1337](https://github.com/tektronix/python-package-ci-cd/pull/1337))
+- chore(python-deps): update dependency platformdirs to v4.14.7 in all dependant actions ([#1339](https://github.com/tektronix/python-package-ci-cd/pull/1339))
+- chore(python-deps): update dependency platformdirs to v4.14.6 in all dependant actions ([#1336](https://github.com/tektronix/python-package-ci-cd/pull/1336))
+- chore(python-deps): update dependency filelock to v4.2.11 in all dependant actions ([#1335](https://github.com/tektronix/python-package-ci-cd/pull/1335))
+- chore(python-deps): update dependency virtualenv to v21.15.7 in all dependant actions ([#1334](https://github.com/tektronix/python-package-ci-cd/pull/1334))
+- chore(python-deps): update dependency toml-sort to v0.26.0 for actions/update_development_dependencies ([#1332](https://github.com/tektronix/python-package-ci-cd/pull/1332))
+- chore(python-deps): update dependency soupsieve to v4.1.1 in all dependant actions ([#1331](https://github.com/tektronix/python-package-ci-cd/pull/1331))
+- chore(config): migrate Renovate config ([#1326](https://github.com/tektronix/python-package-ci-cd/pull/1326))
+- fix(sbom-scan): give the SBOM artifacts and release assets descriptive names ([#1328](https://github.com/tektronix/python-package-ci-cd/pull/1328))
+- chore(python-deps): update dependency typer to v0.28.0 in all dependant actions ([#1319](https://github.com/tektronix/python-package-ci-cd/pull/1319))
+- chore(python-deps): update dependency soupsieve to v4.1 in all dependant actions ([#1323](https://github.com/tektronix/python-package-ci-cd/pull/1323))
+- chore(python-deps): update dependency markdown-it-py to v4.3.0 in all dependant actions ([#1324](https://github.com/tektronix/python-package-ci-cd/pull/1324))
+- chore(python-deps): update dependency loguru to v0.8.0 in all dependant actions ([#1327](https://github.com/tektronix/python-package-ci-cd/pull/1327))
+- chore(python-deps): update dependency xattr to v1.3.1 in all dependant actions ([#1325](https://github.com/tektronix/python-package-ci-cd/pull/1325))
+- chore(python-deps): update dependency filelock to v4.2.10 in all dependant actions ([#1322](https://github.com/tektronix/python-package-ci-cd/pull/1322))
+- chore(python-deps): update dependency click to v8.5.1 in all dependant actions ([#1320](https://github.com/tektronix/python-package-ci-cd/pull/1320))
+- chore(python-deps): update dependency virtualenv to v21.15.6 in all dependant actions ([#1321](https://github.com/tektronix/python-package-ci-cd/pull/1321))
+- chore(python-deps): update dependency pydantic-core to v2.50.3 in all dependant actions ([#1318](https://github.com/tektronix/python-package-ci-cd/pull/1318))
+- chore(python-deps): update dependency typing-inspection to v0.4.5 in all dependant actions ([#1313](https://github.com/tektronix/python-package-ci-cd/pull/1313))
+- chore(python-deps): update dependency soupsieve to v4.0.1 in all dependant actions ([#1316](https://github.com/tektronix/python-package-ci-cd/pull/1316))
+- chore(python-deps): update dependency filelock to v4.2.8 in all dependant actions ([#1311](https://github.com/tektronix/python-package-ci-cd/pull/1311))
+- chore(python-deps): update dependency dulwich to v1.2.21 in all dependant actions ([#1317](https://github.com/tektronix/python-package-ci-cd/pull/1317))
+- chore(gh-actions-deps): update github/codeql-action action to v4.39.3 in all dependant reusable workflows ([#1315](https://github.com/tektronix/python-package-ci-cd/pull/1315))
+- chore(python-deps): update dependency platformdirs to v4.14.4 in all dependant actions ([#1312](https://github.com/tektronix/python-package-ci-cd/pull/1312))
+- chore(python-deps): update dependency virtualenv to v21.15.5 in all dependant actions ([#1310](https://github.com/tektronix/python-package-ci-cd/pull/1310))
+- chore(python-deps): update dependency soupsieve to v4 in all dependant actions ([#1308](https://github.com/tektronix/python-package-ci-cd/pull/1308))
+- chore(python-deps): update dependency virtualenv to v21.15.3 in all dependant actions ([#1309](https://github.com/tektronix/python-package-ci-cd/pull/1309))
+- chore(gh-actions-deps): update github/codeql-action action to v4.39.2 in all dependant reusable workflows ([#1307](https://github.com/tektronix/python-package-ci-cd/pull/1307))
+- chore(python-deps): update dependency filelock to v4.2.7 in all dependant actions ([#1306](https://github.com/tektronix/python-package-ci-cd/pull/1306))
+- chore(gh-actions-deps): update dawidd6/action-download-artifact action to v28 in all dependant reusable workflows ([#1302](https://github.com/tektronix/python-package-ci-cd/pull/1302))
+- chore(python-deps): update dependency anyio to v4.16.0 in all dependant actions ([#1304](https://github.com/tektronix/python-package-ci-cd/pull/1304))
+- chore(python-deps): update dependency fastjsonschema to v2.22.3 in all dependant actions ([#1305](https://github.com/tektronix/python-package-ci-cd/pull/1305))
+- chore(python-deps): update dependency nodeenv to v1.12.0 in all dependant actions ([#1301](https://github.com/tektronix/python-package-ci-cd/pull/1301))
+- chore(python-deps): update dependency platformdirs to v4.14.3 in all dependant actions ([#1303](https://github.com/tektronix/python-package-ci-cd/pull/1303))
+- chore(python-deps): update dependency soupsieve to v3 in all dependant actions ([#1300](https://github.com/tektronix/python-package-ci-cd/pull/1300))
+- chore(python-deps): update dependency platformdirs to v4.14.2 in all dependant actions ([#1299](https://github.com/tektronix/python-package-ci-cd/pull/1299))
+- chore(python-deps): update dependency setuptools to v84.2.1 in all dependant actions ([#1293](https://github.com/tektronix/python-package-ci-cd/pull/1293))
+- chore(gh-actions-deps): update actions/setup-python action to v7.1.0 in all dependant reusable workflows ([#1292](https://github.com/tektronix/python-package-ci-cd/pull/1292))
+- chore(python-deps): update dependency filelock to v4.2.6 in all dependant actions ([#1298](https://github.com/tektronix/python-package-ci-cd/pull/1298))
+- chore(python-deps): update dependency virtualenv to v21.15.2 in all dependant actions ([#1294](https://github.com/tektronix/python-package-ci-cd/pull/1294))
+- chore(python-deps): update dependency msgpack to v1.2.4 in all dependant actions ([#1288](https://github.com/tektronix/python-package-ci-cd/pull/1288))
+- chore(python-deps): update dependency win32-setctime to v1.2.1 in all dependant actions ([#1291](https://github.com/tektronix/python-package-ci-cd/pull/1291))
+- chore(python-deps): update dependency pbs-installer to v2026.10.25 in all dependant actions ([#1290](https://github.com/tektronix/python-package-ci-cd/pull/1290))
+- chore(python-deps): update dependency nodeenv to v1.11.1 in all dependant actions ([#1289](https://github.com/tektronix/python-package-ci-cd/pull/1289))
+- chore(python-deps): update dependency filelock to v4.2.5 in all dependant actions ([#1287](https://github.com/tektronix/python-package-ci-cd/pull/1287))
+- chore(python-deps): update dependency setuptools to v84.1.0 [security] ([#1274](https://github.com/tektronix/python-package-ci-cd/pull/1274))
+- chore(python-deps): update dependency dulwich to v1.2.20 in all dependant actions ([#1284](https://github.com/tektronix/python-package-ci-cd/pull/1284))
+- chore(gh-actions-deps): update stefanzweifel/git-auto-commit-action action to v7.2.1 in all dependant reusable workflows ([#1282](https://github.com/tektronix/python-package-ci-cd/pull/1282))
+- chore(gh-actions-deps): update github/codeql-action action to v4.39.1 in all dependant reusable workflows ([#1278](https://github.com/tektronix/python-package-ci-cd/pull/1278))
+- chore(gh-actions-deps): update pypa/gh-action-pypi-publish action to v1.14.3 in all dependant reusable workflows ([#1281](https://github.com/tektronix/python-package-ci-cd/pull/1281))
+- chore(gh-actions-deps): update hynek/build-and-inspect-python-package action to v3.0.2 in all dependant reusable workflows ([#1280](https://github.com/tektronix/python-package-ci-cd/pull/1280))
+- chore(pre-commit): replace poetry-audit with osv-scanner and update dependencies in configuration files ([#1279](https://github.com/tektronix/python-package-ci-cd/pull/1279))
+
+### Changed
+
+- Bumped dependency versions.
 - The SBOMs created by the `sbom-scan` reusable workflow are now uploaded as workflow artifacts and
     attached to releases as `<repository-name>-sbom.spdx.json` (full SBOM, previously
     `<repository-name>-create-and-scan-sbom.spdx.json`) and
